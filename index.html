@@ -1,7 +1,6 @@
 
 <!DOCTYPE html>
 <html lang="pt">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,11 +9,9 @@
 
     <link rel="stylesheet" href="quiz.css">
 
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Righteous&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-
 </head>
 
 <body>
@@ -40,47 +37,37 @@
                 Começar a descobrir <span>→</span>
             </a>
 
-        
-
         </div>
 
         <div class="inicio-imagem">
-            <img
-                src="imagens/cao-capa.png"
-                alt="Cão a espreitar"
-            >
+            <img src="imagens/cao-capa.png" alt="Cão a espreitar">
         </div>
 
     </main>
 
+    <script>
+    let ultimaPatinha = 0;
+
+    document.addEventListener("mousemove", function(event) {
+
+        const agora = Date.now();
+
+        if (agora - ultimaPatinha < 180) return;
+
+        ultimaPatinha = agora;
+
+        const patinha = document.createElement("span");
+        patinha.classList.add("patinha");
+        patinha.textContent = "🐾";
+
+        patinha.style.left = event.clientX + "px";
+        patinha.style.top = event.clientY + "px";
+
+        document.body.appendChild(patinha);
+
+        setTimeout(() => patinha.remove(), 1000);
+    });
+    </script>
+
 </body>
 </html>
-
-
-<script>
-let ultimaPatinha = 0;
-
-document.addEventListener("mousemove", function(event) {
-
-    const agora = Date.now();
-
-    if (agora - ultimaPatinha < 180) return;
-
-    ultimaPatinha = agora;
-
-    const patinha = document.createElement("span");
-
-    patinha.classList.add("patinha");
-    patinha.textContent = "🐾";
-
-    patinha.style.left = event.clientX + "px";
-    patinha.style.top = event.clientY + "px";
-
-    document.body.appendChild(patinha);
-
-    setTimeout(() => {
-        patinha.remove();
-    }, 1000);
-});
-</script>
-</body>
