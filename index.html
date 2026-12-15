@@ -1,798 +1,86 @@
+
 <!DOCTYPE html>
 <html lang="pt">
 
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Encontra o Teu Patudo</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Encontra o Teu Patudo</title>
+
+    <link rel="stylesheet" href="quiz.css">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Righteous&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 </head>
 
 <body>
 
-<div class="book" id="book">
+    <main class="inicio">
 
-  <div class="spread-left" id="leftPage"></div>
+        <div class="inicio-conteudo">
 
-  <!-- CAPA -->
-  <div class="page" data-page="0">
+            <p class="etiqueta">ADOÇÃO RESPONSÁVEL</p>
 
-    <div class="face front cover">
-      <img src="Imagens/capa.pdf" alt="Capa Encontra o Teu Patudo">
-    </div>
+            <h1>
+                Encontra<br>
+                o Teu<br>
+                <span>Patudo.</span>
+            </h1>
 
-    <div class="face back verso-capa">
-      <img src="Imagens/contracapa.pdf" alt="Verso da capa">
-    </div>
+            <p class="descricao">
+                Cada animal tem uma história e precisa de companhia e amor!
+                Descobre aquele que pode combinar contigo!
+            </p>
 
-  </div>
+            <a href="quiz.html" class="botao">
+                Começar a descobrir <span>→</span>
+            </a>
 
-  <!-- ANIMAIS 1 E 2 -->
-  <div class="page" data-page="1">
+        
 
-    <div class="face front">
-      <img src="Imagens/063.png" alt="063">
-    </div>
+        </div>
 
-    <div class="face back">
-      <img src="Imagens/080.png" alt="080">
-    </div>
+        <div class="inicio-imagem">
+            <img
+                src="imagens/cao-capa.png"
+                alt="Cão a espreitar"
+            >
+        </div>
 
-  </div>
-
-  <!-- ANIMAIS 3 E 4 -->
-  <div class="page" data-page="2">
-
-    <div class="face front">
-      <img src="Imagens/095.png" alt="095">
-    </div>
-
-    <div class="face back">
-      <img src="Imagens/165.png" alt="165">
-    </div>
-
-  </div>
-
-  <!-- ANIMAIS 5 E 6 -->
-  <div class="page" data-page="3">
-
-    <div class="face front">
-      <img src="Imagens/339.png" alt="339">
-    </div>
-
-    <div class="face back">
-      <img src="Imagens/348.png" alt="348">
-    </div>
-
-  </div>
-
-  <!-- ANIMAIS 7 E 8 -->
-  <div class="page" data-page="4">
-
-    <div class="face front">
-      <img src="Imagens/353.png" alt="353">
-    </div>
-
-    <div class="face back">
-      <img src="Imagens/363.png" alt="363">
-    </div>
-
-  </div>
-
-  <!-- ANIMAIS 9 E 10 -->
-  <div class="page" data-page="5">
-
-    <div class="face front">
-      <img src="Imagens/368.png" alt="368">
-    </div>
-
-    <div class="face back">
-      <img src="Imagens/391.png" alt="391">
-    </div>
-
-  </div>
-
-  <!-- CONTRACAPA -->
-  <div class="page" data-page="6">
-
-    <div class="face front verso-contracapa">
-      <img src="Imagens/contracapa.pdf" alt="Contracapa">
-    </div>
-
-    <div class="face back back-cover">
-      <img src="Imagens/contracapa.pdf" alt="Contracapa">
-    </div>
-
-  </div>
-
-  <!-- CONTROLOS -->
-  <div class="controls">
-
-    <button id="prev" aria-label="Página anterior">←</button>
-    <span id="counter">CAPA</span>
-    <button id="next" aria-label="Página seguinte">→</button>
-
-  </div>
-
-  <div class="hint">
-    ESPAÇO PARA AVANÇAR · SETAS PARA NAVEGAR
-  </div>
-
-</div>
-
-
-<!-- GUIA FINAL -->
-<section class="guia-final" id="guiaFinal">
-
-  <button class="fechar-guia" id="fecharGuia">✕</button>
-
-  <div class="guia-conteudo">
-
-    <button class="voltar-catalogo" id="voltarCatalogo">←</button>
-
-    <div class="guia-titulo">
-
-      <p>GUIA DE ADOÇÃO</p>
-
-      <h1>Uma nova etapa começa agora</h1>
-
-      <span>Descobre como ajudar o teu patudo a adaptar-se</span>
-
-      <br>
-
-      <button id="abrirJogo" class="btn-extra">➔</button>
-
-    </div>
-
-    <div class="desdobravel" id="desdobravel">
-
-      <article class="painel painel-um">
-
-        <span class="numero">01</span>
-        <h2>Prepara a casa</h2>
-
-        <p>
-          Antes da chegada prepara um espaço tranquilo,
-          confortável e seguro para o animal.
-        </p>
-
-      </article>
-
-      <article class="painel painel-dois">
-
-        <span class="numero">02</span>
-        <h2>Dá-lhe tempo</h2>
-
-        <p>
-          Deixa-o explorar a casa ao seu ritmo.
-          Não forces o contacto e respeita o seu espaço.
-        </p>
-
-      </article>
-
-      <article class="painel painel-tres">
-
-        <span class="numero">03</span>
-        <h2>Cria uma rotina</h2>
-
-        <p>
-          Mantém horários para a alimentação,
-          descanso, higiene e passeios.
-        </p>
-
-      </article>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<!-- JOGO -->
-<section class="jogo" id="jogo">
-
-  <button class="voltar-simples" id="voltarJogo">←</button>
-
-  <button class="fechar-simples" id="fecharJogo" aria-label="Fechar">✕</button>
-
-  <h2>Prepara a casa do teu patudo</h2>
-
-  <p id="jogoInfo">Arrasta cada item para o sítio certo.</p>
-
-  <div class="zonas">
-
-    <div class="zona" data-zona="casa">
-      <h3>Casa do patudo</h3>
-      <div class="conteudo"></div>
-    </div>
-
-    <div class="zona" data-zona="fora">
-      <h3>Fora do alcance</h3>
-      <div class="conteudo"></div>
-    </div>
-
-  </div>
-
-  <div id="itens"></div>
-
-  <p id="pontos"></p>
-
-  <div id="final" hidden>
-
-    <h3>Casa pronta! Parabéns.</h3>
-
-    <button class="btn-extra" id="voltarDoFim">
-      Voltar ao guia
-    </button>
-
-  </div>
-
-</section>
-
-
-<script>
-
-
-
-const ordemAnimais = JSON.parse(
-  localStorage.getItem("ordemAnimaisPatudo") || "null"
-);
-
-const imagensOriginais = [
-  "063.png",
-  "080.png",
-  "095.png",
-  "165.png",
-  "339.png",
-  "348.png",
-  "353.png",
-  "363.png",
-  "368.png",
-  "391.png"
-];
-
-if (
-  Array.isArray(ordemAnimais) &&
-  ordemAnimais.length === 10 &&
-  ordemAnimais.every(nome => imagensOriginais.includes(nome)) &&
-  new Set(ordemAnimais).size === 10
-) {
-
-  const imagensAnimais = [
-    ...document.querySelectorAll(
-      ".page:not([data-page='0']):not([data-page='6']) .face.front img, " +
-      ".page:not([data-page='0']):not([data-page='6']) .face.back img"
-    )
-  ];
-
-  ordemAnimais.forEach((nomeImagem, index) => {
-
-    const imagem = imagensAnimais[index];
-
-    if (imagem) {
-      imagem.src = "imagens/" + nomeImagem;
-      imagem.alt = "Animal " + nomeImagem.replace(".png", "");
-    }
-
-  });
-
-}
-
-
-
-
-const pages = [...document.querySelectorAll(".page")];
-
-const counter = document.getElementById("counter");
-const leftPage = document.getElementById("leftPage");
-const book = document.getElementById("book");
-
-const guiaFinal = document.getElementById("guiaFinal");
-const fecharGuia = document.getElementById("fecharGuia");
-const jogo = document.getElementById("jogo");
-
-const byId = id => document.getElementById(id);
-
-let current = 0;
-let guiaAberto = false;
-let isTurning = false;
-
-
-function atualizarContador() {
-
-  leftPage.style.visibility = current === 0
-    ? "hidden"
-    : "visible";
-
-  if (current === 0) {
-
-    counter.textContent = "CAPA";
-
-  } else if (current === pages.length) {
-
-    counter.textContent = "CONTRACAPA";
-
-  } else {
-
-    counter.textContent = "PÁGINA " + current;
-
-  }
-
-}
-
-
-function render() {
-
-  pages.forEach((page, index) => {
-
-    const flipped = index < current;
-
-    page.classList.toggle("flipped", flipped);
-
-    page.style.zIndex = flipped
-      ? index + 1
-      : pages.length - index + 10;
-
-  });
-
-  atualizarContador();
-
-}
-
-
-function virarFolha(direcao) {
-
-  if (isTurning || guiaAberto) return;
-
-  if (direcao === 1 && current >= pages.length) return;
-  if (direcao === -1 && current <= 0) return;
-
-  const index = direcao === 1 ? current : current - 1;
-
-  const page = pages[index];
-
-  isTurning = true;
-
-  page.style.zIndex = pages.length + 20;
-
-  current += direcao;
-
-  pages.forEach((p, i) => {
-
-    const flipped = i < current;
-
-    p.classList.toggle("flipped", flipped);
-
-    if (p !== page) {
-
-      p.style.zIndex = flipped
-        ? i + 1
-        : pages.length - i + 10;
-
-    }
-
-  });
-
-  atualizarContador();
-
-  function terminarAnimacao(event) {
-
-    if (
-      event.target !== page ||
-      event.propertyName !== "transform"
-    ) return;
-
-    page.style.zIndex = current > index
-      ? index + 1
-      : pages.length - index + 10;
-
-    isTurning = false;
-
-    page.removeEventListener(
-      "transitionend",
-      terminarAnimacao
-    );
-
-  }
-
-  page.addEventListener(
-    "transitionend",
-    terminarAnimacao
-  );
-
-}
-
-
-function nextPage() {
-  virarFolha(1);
-}
-
-
-function prevPage() {
-  virarFolha(-1);
-}
-
-
-
-
-function abrirGuia() {
-
-  if (current === pages.length && !guiaAberto) {
-
-    guiaAberto = true;
-
-    guiaFinal.classList.add("visivel");
-
-    setTimeout(() => {
-      guiaFinal.classList.add("aberto");
-    }, 100);
-
-  }
-
-}
-
-
-function fecharGuiaFinal() {
-
-  guiaFinal.classList.remove("aberto");
-
-  setTimeout(() => {
-
-    guiaFinal.classList.remove("visivel");
-
-    guiaAberto = false;
-
-  }, 700);
-
-}
-
-
-
-
-byId("next").addEventListener("click", nextPage);
-
-byId("prev").addEventListener("click", prevPage);
-
-fecharGuia.addEventListener("click", fecharGuiaFinal);
-
-
-byId("voltarCatalogo").addEventListener("click", function() {
-
-  fecharGuiaFinal();
-
-  current = pages.length - 2;
-
-  render();
-
-});
-
-
-
-
-document.addEventListener("keydown", event => {
-
-  if (jogo.classList.contains("aberto")) {
-
-    if (event.code === "Escape") sairJogo();
-
-    return;
-
-  }
-
-  if (event.code === "Space") {
-
-    event.preventDefault();
-
-    if (guiaAberto) return;
-
-    if (current < pages.length) {
-
-      nextPage();
-
-    } else {
-
-      abrirGuia();
-
-    }
-
-  }
-
-  if (event.code === "ArrowRight" && !guiaAberto) {
-    nextPage();
-  }
-
-  if (event.code === "ArrowLeft" && !guiaAberto) {
-    prevPage();
-  }
-
-  if (event.code === "Escape" && guiaAberto) {
-    fecharGuiaFinal();
-  }
-
-});
-
-
-
-
-book.addEventListener("click", event => {
-
-  if (event.target.closest("button")) return;
-
-  const rect = book.getBoundingClientRect();
-
-  const x = event.clientX - rect.left;
-
-  if (x >= rect.width / 2) {
-
-    nextPage();
-
-  } else {
-
-    prevPage();
-
-  }
-
-});
-
-
-render();
-
-
-
-const itensJogo = [
-
-  {
-    nome: "Cama",
-    icone: "🛏️",
-    zona: "casa",
-    dica: "Todos precisam de um canto só deles."
-  },
-
-  {
-    nome: "Água",
-    icone: "💧",
-    zona: "casa",
-    dica: "Água fresca sempre disponível."
-  },
-
-  {
-    nome: "Ração",
-    icone: "🍖",
-    zona: "casa",
-    dica: "Ração adequada à idade e à espécie."
-  },
-
-  {
-    nome: "Brinquedo",
-    icone: "🎾",
-    zona: "casa",
-    dica: "Brincar ajuda a gastar energia."
-  },
-
-  {
-    nome: "Arranhador",
-    icone: "🐾",
-    zona: "casa",
-    dica: "Protege o teu sofá."
-  },
-
-  {
-    nome: "Coleira",
-    icone: "🦮",
-    zona: "casa",
-    dica: "Com identificação e chip registado."
-  },
-
-  {
-    nome: "Chocolate",
-    icone: "🍫",
-    zona: "fora",
-    dica: "O chocolate é tóxico para cães e gatos."
-  },
-
-  {
-    nome: "Uvas",
-    icone: "🍇",
-    zona: "fora",
-    dica: "As uvas podem causar problemas nos rins."
-  },
-
-  {
-    nome: "Lírio",
-    icone: "🌷",
-    zona: "fora",
-    dica: "Os lírios são muito perigosos para gatos."
-  },
-
-  {
-    nome: "Detergente",
-    icone: "🧴",
-    zona: "fora",
-    dica: "Produtos de limpeza guardam-se trancados."
-  }
-
-];
-
-
-const zonasEl = [...document.querySelectorAll(".zona")];
-
-let certos = 0;
-let erros = 0;
-
-
-function iniciarJogo() {
-
-  certos = 0;
-  erros = 0;
-
-  byId("final").hidden = true;
-
-  byId("jogoInfo").textContent =
-    "Arrasta cada item para o sítio certo.";
-
-  zonasEl.forEach(z => {
-    z.querySelector(".conteudo").innerHTML = "";
-  });
-
-  const area = byId("itens");
-
-  area.innerHTML = "";
-
-  [...itensJogo]
-    .sort(() => Math.random() - 0.5)
-    .forEach(it => {
-
-      const el = document.createElement("div");
-
-      el.className = "item";
-
-      el.innerHTML = `${it.icone}<small>${it.nome}</small>`;
-
-      ligarArrasto(el, it);
-
-      area.appendChild(el);
-
-    });
-
-  atualizarPontos();
-
-}
-
-
-function atualizarPontos() {
-
-  byId("pontos").textContent =
-    `${certos} de ${itensJogo.length} certos · ${erros} erros`;
-
-}
-
-
-function zonaEm(x, y, el) {
-
-  el.style.pointerEvents = "none";
-
-  const alvo = document.elementFromPoint(x, y);
-
-  el.style.pointerEvents = "";
-
-  return alvo ? alvo.closest(".zona") : null;
-
-}
-
-
-function ligarArrasto(el, it) {
-
-  let x0 = 0;
-  let y0 = 0;
-
-  el.addEventListener("pointerdown", e => {
-
-    if (el.classList.contains("certo")) return;
-
-    x0 = e.clientX;
-    y0 = e.clientY;
-
-    el.setPointerCapture(e.pointerId);
-
-    el.classList.add("arrastar");
-
-  });
-
-
-  el.addEventListener("pointermove", e => {
-
-    if (!el.classList.contains("arrastar")) return;
-
-    el.style.translate =
-      `${e.clientX - x0}px ${e.clientY - y0}px`;
-
-    const z = zonaEm(e.clientX, e.clientY, el);
-
-    zonasEl.forEach(zz => {
-      zz.classList.toggle("sobre", zz === z);
-    });
-
-  });
-
-
-  el.addEventListener("pointerup", e => {
-
-    if (!el.classList.contains("arrastar")) return;
-
-    el.classList.remove("arrastar");
-
-    zonasEl.forEach(zz => {
-      zz.classList.remove("sobre");
-    });
-
-    const z = zonaEm(e.clientX, e.clientY, el);
-
-    el.style.translate = "";
-
-    if (!z) return;
-
-    if (z.dataset.zona === it.zona) {
-
-      el.classList.add("certo");
-
-      z.querySelector(".conteudo").appendChild(el);
-
-      certos++;
-
-      byId("jogoInfo").textContent = it.dica;
-
-    } else {
-
-      el.classList.add("errado");
-
-      setTimeout(() => {
-        el.classList.remove("errado");
-      }, 400);
-
-      erros++;
-
-      byId("jogoInfo").textContent =
-        "Hmm, tenta outra vez.";
-
-    }
-
-    atualizarPontos();
-
-    if (certos === itensJogo.length) {
-      byId("final").hidden = false;
-    }
-
-  });
-
-}
-
-
-
-
-function sairJogo() {
-  jogo.classList.remove("aberto");
-}
-
-
-byId("abrirJogo").addEventListener("click", () => {
-
-  iniciarJogo();
-
-  jogo.style.zIndex = "2147483000";
-
-  jogo.classList.add("aberto");
-
-});
-
-
-byId("fecharJogo").addEventListener("click", sairJogo);
-
-byId("voltarJogo").addEventListener("click", sairJogo);
-
-byId("voltarDoFim").addEventListener("click", sairJogo);
-
-</script>
+    </main>
 
 </body>
 </html>
+
+
+<script>
+let ultimaPatinha = 0;
+
+document.addEventListener("mousemove", function(event) {
+
+    const agora = Date.now();
+
+    if (agora - ultimaPatinha < 180) return;
+
+    ultimaPatinha = agora;
+
+    const patinha = document.createElement("span");
+
+    patinha.classList.add("patinha");
+    patinha.textContent = "🐾";
+
+    patinha.style.left = event.clientX + "px";
+    patinha.style.top = event.clientY + "px";
+
+    document.body.appendChild(patinha);
+
+    setTimeout(() => {
+        patinha.remove();
+    }, 1000);
+});
+</script>
+</body>
