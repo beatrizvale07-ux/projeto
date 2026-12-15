@@ -78,32 +78,32 @@ if (quizForm) {
             idade: dados.get("idade")
         };
 
-        // Calcular pontuação
+    
         const ranking = animais.map((animal, index) => ({
             ...animal,
             pontos: calcularCompatibilidade(animal, respostas),
             ordemOriginal: index
         }));
 
-        // Ordenar do mais compatível para o menos compatível
+        
         ranking.sort((a, b) =>
             b.pontos - a.pontos ||
             a.ordemOriginal - b.ordemOriginal
         );
 
-        // Guardar respostas
+        
         localStorage.setItem(
             "preferenciasPatudo",
             JSON.stringify(respostas)
         );
 
-        // Guardar ordem dos animais
+     
         localStorage.setItem(
             "ordemAnimaisPatudo",
             JSON.stringify(ranking.map(a => a.imagem))
         );
 
-        // Mensagem
+       
         let mensagem = "Já encontrámos os animais que podem combinar contigo! ";
 
         if (respostas.animal === "cao") {
