@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Que Patudo Combina Contigo?</title>
+
+    <link rel="stylesheet" href="quiz.css">
+</head>
+
+<body>
+
+    <main class="quiz-container">
+
+        <a href="inicio.html" class="voltar">← Voltar</a>
+
+       
+
+        <h1>Que patudo combina contigo?</h1>
+
+        <p class="descricao">
+            Responde a algumas perguntas para descobrires
+            os animais que podem combinar com o teu estilo de vida.
+        </p>
+
+        <form id="quizForm">
+
+            <section class="pergunta">
+                <h2>01. Que animal gostarias de adotar?</h2>
+
+                <label>
+                    <input type="radio" name="animal" value="cao" required>
+                    Cão
+                </label>
+
+                <label>
+                    <input type="radio" name="animal" value="gato">
+                    Gato
+                </label>
+
+                <label>
+                    <input type="radio" name="animal" value="indiferente">
+                    Não tenho preferência
+                </label>
+            </section>
+
+
+            <section class="pergunta">
+                <h2>02. Que personalidade preferes?</h2>
+
+                <label>
+                    <input type="radio" name="personalidade" value="calmo" required>
+                    Calmo e tranquilo
+                </label>
+
+                <label>
+                    <input type="radio" name="personalidade" value="energetico">
+                    Ativo e brincalhão
+                </label>
+
+                <label>
+                    <input type="radio" name="personalidade" value="independente">
+                    Independente
+                </label>
+
+                <label>
+                    <input type="radio" name="personalidade" value="indiferente">
+                    Não tenho preferência
+                </label>
+            </section>
+
+
+            <section class="pergunta">
+                <h2>03. Quanto tempo tens disponível?</h2>
+
+                <label>
+                    <input type="radio" name="tempo" value="pouco" required>
+                    Pouco tempo
+                </label>
+
+                <label>
+                    <input type="radio" name="tempo" value="moderado">
+                    Algumas horas por dia
+                </label>
+
+                <label>
+                    <input type="radio" name="tempo" value="muito">
+                    Bastante tempo
+                </label>
+
+                <label>
+                    <input type="radio" name="tempo" value="indiferente">
+                    Não tenho preferência
+                </label>
+            </section>
+
+
+            <section class="pergunta">
+                <h2>04. Tens preferência pela idade do animal?</h2>
+
+                <label>
+                    <input type="radio" name="idade" value="bebé" required>
+                    Bebé / jovem
+                </label>
+
+                <label>
+                    <input type="radio" name="idade" value="adulto">
+                    Adulto
+                </label>
+
+                <label>
+                    <input type="radio" name="idade" value="senior">
+                    Sénior
+                </label>
+
+                <label>
+                    <input type="radio" name="idade" value="indiferente">
+                    Não tenho preferência
+                </label>
+            </section>
+
+
+            <button type="submit" class="botao">
+                Ver o meu resultado
+            </button>
+
+        </form>
+
+
+        <section id="resultado" class="resultado" hidden>
+
+            <p class="etiqueta">O TEU RESULTADO</p>
+
+            <h2>Já podemos começar a procurar!</h2>
+
+            <p id="mensagemResultado"></p>
+
+            <a href="index.html" class="botao">
+                Descobrir os animais
+            </a>
+
+        </section>
+
+    </main>
+
+    <script src="quiz.js"></script>
+
+</body>
+</html>
